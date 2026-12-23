@@ -1,1 +1,6 @@
 Datasets
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+.env
+cleaned_data/
