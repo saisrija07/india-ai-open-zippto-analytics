@@ -1,0 +1,9 @@
+group,city,users
+control,Bengaluru,7119
+control,Gurugram,3798
+control,Hyderabad,3731
+control,Mumbai,6254
+free_delivery,Bengaluru,7255
+free_delivery,Gurugram,3729
+free_delivery,Hyderabad,3727
+free_delivery,Mumbai,6387
