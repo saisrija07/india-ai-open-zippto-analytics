@@ -12,6 +12,8 @@ Are Zippto's midnight to 4 AM orders making or losing money?
    python -m pip install -r requirements.txt
    ```
 3. Run `notebooks/01_data_cleaning.ipynb`. It creates `cleaned_data/orders_clean.csv`
+4. Run `notebooks/02_questions_and_margin.ipynb` for the 12 questions and margin per order
+5. Run `notebooks/03_experiment.ipynb` for the free delivery experiment
 
 ## Cleaning, in short
 
@@ -20,3 +22,4 @@ Are Zippto's midnight to 4 AM orders making or losing money?
 - Duplicate copies and test orders removed
 - Refunds moved onto their original order
 - Only delivered orders kept
+- Checked against the customer, store, rider, experiment and cost files
