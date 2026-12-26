@@ -2,7 +2,7 @@
 
 **Are Zippto's late-night (midnight to 4 AM) orders making or losing money?**
 
-**[Live dashboard](https://india-ai-open-zippto-analytics.streamlit.app/)** · [Full report](report/Zippto_Night_Owl_report.md)
+**[Live dashboard](https://india-ai-open-zippto-analytics.streamlit.app/)**
 
 Built for AccioJob's India AI Open, Round 2 (Data Analyst, Build track).
 
