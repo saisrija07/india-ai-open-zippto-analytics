@@ -31,14 +31,12 @@ data = pd.DataFrame({
     # plain numbers instead of customer ids, only needed for the repeat rate
     'customer': pd.factorize(orders['customer_id'])[0],
     'gmv': orders['gmv'],
-    'net_gmv': orders['net_gmv'],
-    # the parts of the margin, for the build-up chart
+    # the parts of the margin, shown in the revenue to margin table
     'revenue': revenue.round(4),
     'rider_cost': orders['hour_ist'].map(rider_cost),
     'packaging_cost': float(costs['packaging_cost_per_order']),
     'store_cost': store_cost.round(4),
     'margin': margin.round(4),
-    'margin_after_refunds': (margin - orders['refund_amount']).round(4),
     'on_time': orders['on_time'],
 })
 assert data.notna().all().all()

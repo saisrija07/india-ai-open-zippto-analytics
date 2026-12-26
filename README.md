@@ -14,8 +14,9 @@ Are Zippto's midnight to 4 AM orders making or losing money?
 3. Run `notebooks/01_data_cleaning.ipynb`. It creates `cleaned_data/orders_clean.csv`
 4. Run `notebooks/02_questions_and_margin.ipynb` for the 12 questions and margin per order
 5. Run `notebooks/03_experiment.ipynb` for the free delivery experiment
-6. Run `python dashboard/prepare_data.py` to build the dashboard data
-7. Run `streamlit run dashboard/app.py` to open the dashboard
+6. Run `notebooks/04_forecast.ipynb` for the 4-week night demand forecast (bonus)
+7. Run `python dashboard/prepare_data.py` to build the dashboard data
+8. Run `streamlit run dashboard/app.py` to open the dashboard
 
 ## Cleaning, in short
 

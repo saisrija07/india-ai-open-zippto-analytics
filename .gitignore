@@ -4,3 +4,8 @@ Datasets
 .ipynb_checkpoints/
 .env
 cleaned_data/
+.env.*
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.log
