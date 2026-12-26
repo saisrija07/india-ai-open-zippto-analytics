@@ -31,7 +31,9 @@ data = pd.DataFrame({
     # plain numbers instead of customer ids, only needed for the repeat rate
     'customer': pd.factorize(orders['customer_id'])[0],
     'gmv': orders['gmv'],
-    # the parts of the margin, shown in the revenue to margin table
+    'discount': orders['discount'],
+    'delivery_fee': orders['delivery_fee'],
+    # the parts of the margin, shown in the order value circles
     'revenue': revenue.round(4),
     'rider_cost': orders['hour_ist'].map(rider_cost),
     'packaging_cost': float(costs['packaging_cost_per_order']),
