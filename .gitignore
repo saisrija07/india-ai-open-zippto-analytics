@@ -9,3 +9,4 @@ cleaned_data/
 __pycache__/
 *.pyc
 *.log
+report/*.zip
